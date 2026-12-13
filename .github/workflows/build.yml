@@ -1,0 +1,90 @@
+# Verifies the site actually builds. No local Ruby/Jekyll toolchain exists on the maintainer's
+# machine, so this is the first (and only) place `jekyll build` runs before GitHub Pages does.
+# Build + internal link check only - deployment is GitHub Pages' own branch build (Settings -> Pages).
+name: Build
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+
+      - name: Build site
+        run: bundle exec jekyll build --strict_front_matter
+
+      - name: Check internal links
+        run: |
+          gem install html-proofer
+          htmlproofer ./_site --disable-external
+
+      # The site lives at the root of stromfenster.app, and the app links /, /datenschutz.html and
+      # /impressum.html there. The custom domain must reach the build, and no link may still point
+      # below the old project path /stromfenster-web.
+      - name: Check custom domain and root paths
+        run: |
+          [ "$(cat _site/CNAME)" = "stromfenster.app" ] || { echo "::error::_site/CNAME is not stromfenster.app"; exit 1; }
+          if grep -rn -- '/stromfenster-web' _site --include='*.html'; then
+            echo "::error::a rendered page still links below /stromfenster-web"; exit 1
+          fi
+
+      # Look at what was rendered, not at the Markdown it came from. Exactly the three
+      # published pages (a page published by mistake fails here), and on each of them
+      # the navigation, and in its footer the attribution of Energy-Charts, SMARD (the price data)
+      # and ENTSO-E.
+      - name: Check rendered pages, navigation and attribution
+        run: |
+          pages=$(find _site -name '*.html' | sort)
+          expected=$'_site/datenschutz.html\n_site/impressum.html\n_site/index.html'
+          [ "$pages" = "$expected" ] || { echo "::error::built pages differ from the three published ones: $(echo $pages)"; exit 1; }
+          for f in $pages; do
+            for needle in '>Start<' '>Datenschutz<' '>Impressum<'; do
+              grep -q -- "$needle" "$f" || { echo "::error file=$f::missing in the rendered page: $needle"; exit 1; }
+            done
+            # The attribution must be in the rendered footer itself, not just
+            # somewhere on the page. And it is the attribution that is looked for, "Fraunhofer ISE, CC BY
+            # 4.0": a bare "CC BY 4.0" would also match the site's own content licence in the same footer.
+            footer=$(sed -n '/<footer/,/<\/footer>/p' "$f")
+            [ -n "$footer" ] || { echo "::error file=$f::no <footer> in the rendered page"; exit 1; }
+            for needle in 'Energy-Charts' 'Fraunhofer ISE, CC BY 4.0' 'Bundesnetzagentur | SMARD.de' 'ENTSO-E Transparency Platform'; do
+              grep -q -- "$needle" <<< "$footer" || { echo "::error file=$f::missing in the rendered footer: $needle"; exit 1; }
+            done
+          done
+
+      # The Impressum and the Datenschutzerklärung render the operator details from
+      # _data/betreiber.yml. A typo in a Liquid tag would leave them empty or show the raw tag.
+      - name: Check legal pages render the operator details
+        run: |
+          for f in _site/impressum.html _site/datenschutz.html; do
+            grep -q 'mailto:stromfenster@gmail.com' "$f" || { echo "::error file=$f::contact address not rendered"; exit 1; }
+            grep -q 'c/o Impressumservice Dein-Impressum' "$f" || { echo "::error file=$f::c/o line of the postal address not rendered"; exit 1; }
+            if grep -n -E '\{\{|\{%' "$f"; then echo "::error file=$f::unrendered Liquid in the page"; exit 1; fi
+          done
+
+      # The built site, to look at before it is published.
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: _site
+          retention-days: 7
+
+      # The operator details are complete (_data/betreiber.yml); a placeholder coming back must not
+      # reach the published Impressum.
+      - name: No unfilled placeholders
+        run: |
+          if grep -rn "PLATZHALTER" _site; then
+            echo "::error::Site contains [PLATZHALTER: ...] fields - fill them in _data/betreiber.yml."; exit 1
+          fi

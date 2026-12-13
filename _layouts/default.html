@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'de' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.title != site.title %}{{ page.title }} – {{ site.title_suffix }}{% else %}{{ site.title_suffix }}{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description | strip_html | strip_newlines }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ site.title_suffix }}">
+  <meta property="og:description" content="{{ page.description | default: site.description | strip_html | strip_newlines }}">
+  <meta property="og:image" content="{{ site.url }}/assets/preview.png">
+  <link rel="icon" type="image/svg+xml" href="{{ "/assets/logo.svg" | relative_url }}">
+  <style>
+    /* Figtree and the colours are the app's. The font is served from this site, never from a CDN. */
+    @font-face {
+      font-family: "Figtree";
+      src: url("{{ "/assets/fonts/figtree.ttf" | relative_url }}") format("truetype");
+      font-weight: 300 900;
+      font-display: swap;
+    }
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f4ec;
+      --surface: #ffffff;
+      --fg: #14231a;
+      --muted: #4a574e;
+      --accent: #1b5e20;
+      --on-accent: #ffffff;
+      --border: #d8d5c8;
+      --chip: #e3f0e0;
+      --chip-fg: #14452b;
+      --panel: #1b5e20;
+      --bezel: #14231a;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101712;
+        --surface: #19221c;
+        --fg: #ecf1ea;
+        --muted: #a9b5ac;
+        --accent: #a9d8ad;
+        --on-accent: #10240f;
+        --border: #2c3a30;
+        --chip: #21362a;
+        --chip-fg: #c5e6c8;
+        --panel: #1e3a24;
+        --bezel: #34463a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 1.05rem;
+      line-height: 1.55;
+    }
+    .wrap { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+    .wide .wrap { max-width: 62rem; }
+    header.site-header .wrap {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 0.4rem 1.25rem; padding-top: 1.1rem; padding-bottom: 1.1rem;
+    }
+    .site-title {
+      display: inline-flex; align-items: center; gap: 0.55rem;
+      font-weight: 800; font-size: 1.2rem; text-decoration: none; color: var(--fg);
+    }
+    .site-title img { width: 1.75rem; height: 1.75rem; }
+    nav.site-nav a {
+      color: var(--muted); text-decoration: none; margin-left: 1rem; font-size: 0.95rem;
+    }
+    nav.site-nav a:first-child { margin-left: 0; }
+    nav.site-nav a:hover, nav.site-nav a:focus { color: var(--accent); text-decoration: underline; }
+    main { padding: 1.5rem 0 2.5rem; }
+    h1, h2, h3 { line-height: 1.2; letter-spacing: -0.01em; }
+    main h1 { margin-top: 0; }
+    main h2 { margin-top: 2rem; }
+    a { color: var(--accent); }
+    img { max-width: 100%; height: auto; }
+    figure { margin: 0; }
+
+    /* Start page */
+    section { margin: 3.5rem 0; }
+    section > h2:first-child, .split h2 { margin-top: 0; }
+    .hero {
+      display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+      gap: 3rem; align-items: center; margin-top: 1rem;
+    }
+    .hero h1 { font-size: clamp(2rem, 6vw, 3.1rem); font-weight: 800; line-height: 1.1; margin: 1rem 0; text-wrap: balance; }
+    .lead { font-size: 1.2rem; color: var(--muted); }
+    .chip {
+      display: inline-block; margin: 0; padding: 0.25rem 0.85rem; border-radius: 999px;
+      background: var(--chip); color: var(--chip-fg); font-size: 0.9rem; font-weight: 700;
+    }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin: 1.75rem 0 1rem; }
+    .store, .button {
+      display: inline-flex; align-items: center; gap: 0.7rem; min-height: 3.25rem;
+      padding: 0.5rem 1.2rem; border-radius: 0.8rem; font-weight: 700; text-decoration: none;
+    }
+    .store { background: #0d1410; color: #ffffff; border: 1px solid #3a4a3f; line-height: 1.2; }
+    .store::before {
+      content: ""; width: 0.95rem; height: 1.1rem; background: #a9d8ad;
+      clip-path: polygon(0 0, 100% 50%, 0 100%);
+    }
+    .store small { display: block; font-weight: 400; font-size: 0.75rem; }
+    .button { background: var(--accent); color: var(--on-accent); }
+    .facts { color: var(--muted); font-size: 0.95rem; }
+    .phone { justify-self: center; }
+    .phone img {
+      display: block; width: 18.5rem; border: 0.45rem solid var(--bezel); border-radius: 2rem;
+      box-shadow: 0 1.5rem 3rem rgba(20, 35, 26, 0.18);
+    }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr)); gap: 1rem; }
+    .card { background: var(--surface); border-radius: 1.25rem; padding: 1.4rem; }
+    .card h3, .plain h3 { margin: 0 0 0.5rem; }
+    .card p, .plain p { margin: 0; color: var(--muted); }
+    .plain > div { border-top: 3px solid var(--accent); padding-top: 1rem; }
+    .split {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
+      gap: 2rem; align-items: center; padding: 2rem;
+    }
+    .split img { display: block; margin: 0 auto; filter: drop-shadow(0 0.5rem 1rem rgba(20, 35, 26, 0.15)); }
+    .split p.example { margin-top: 1rem; font-size: 0.9rem; }
+    .panel { background: var(--panel); color: #ffffff; border-radius: 1.25rem; padding: 2rem; }
+    .panel h2 { margin-bottom: 0.5rem; }
+    .panel p { max-width: 38rem; }
+    .panel a { color: #ffffff; }
+    .panel .button { background: #ffffff; color: #14452b; overflow-wrap: anywhere; }
+    @media (max-width: 46rem) {
+      .hero { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+      .split, .panel { padding: 1.4rem; }
+    }
+
+    code, pre { background: rgba(127, 127, 127, 0.12); border-radius: 4px; }
+    code { padding: 0.1em 0.35em; font-size: 0.9em; }
+    pre { padding: 0.75rem; overflow-x: auto; }
+    pre code { background: none; padding: 0; }
+    table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+    th, td { border: 1px solid var(--border); padding: 0.4rem 0.6rem; text-align: left; }
+    blockquote {
+      margin: 1rem 0; padding: 0.25rem 1rem; border-left: 3px solid var(--border); color: var(--muted);
+    }
+    footer.site-footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+    footer.site-footer .wrap { padding-top: 1.5rem; padding-bottom: 2rem; }
+    footer.site-footer h2 {
+      font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted);
+      margin: 1.25rem 0 0.4rem; font-weight: 600;
+    }
+    footer.site-footer h2:first-child { margin-top: 0; }
+    footer.site-footer ul { list-style: none; padding: 0; margin: 0; }
+    footer.site-footer li { margin: 0.15rem 0; }
+    footer.site-footer a { color: var(--muted); }
+    footer.site-footer a:hover, footer.site-footer a:focus { color: var(--accent); }
+    footer.site-footer p { max-width: 38rem; }
+    .support-btn {
+      display: inline-block; margin-top: 0.75rem; padding: 0.45rem 0.9rem;
+      border: 1px solid var(--accent); border-radius: 6px; color: var(--accent);
+      text-decoration: none; font-weight: 600; font-size: 0.9rem;
+    }
+    .support-btn:hover, .support-btn:focus { background: var(--accent); color: var(--bg); }
+  </style>
+</head>
+<body{% if page.wide %} class="wide"{% endif %}>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-title" href="{{ "/" | relative_url }}"><img src="{{ "/assets/logo.svg" | relative_url }}" width="26" height="26" alt="">{{ site.title }}</a>
+      <nav class="site-nav">
+        <a href="{{ "/" | relative_url }}">Start</a>
+        <a href="{{ "/datenschutz.html" | relative_url }}">Datenschutz</a>
+        <a href="{{ "/impressum.html" | relative_url }}">Impressum</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <main>
+      {{ content }}
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2>Weiterführende Quellen</h2>
+      <ul>
+        <li><a href="https://energy-charts.info/" target="_blank" rel="noopener">Energy-Charts (Fraunhofer ISE)</a> – Erzeugungsmix, CC BY 4.0</li>
+        <li><a href="https://www.smard.de/" target="_blank" rel="noopener">Bundesnetzagentur | SMARD.de</a> – Day-Ahead-Börsenpreise, CC BY 4.0</li>
+        <li><a href="https://transparency.entsoe.eu/" target="_blank" rel="noopener">ENTSO-E Transparency Platform</a></li>
+        <li><a href="https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/13_2025_cc.pdf" target="_blank" rel="noopener">Umweltbundesamt, CLIMATE CHANGE 13/2025</a> – Emissionsfaktoren</li>
+        <li><a href="https://www.electricitymaps.com/resources/publications" target="_blank" rel="noopener">Electricity Maps Publications</a> – Durchschnitt vs. Grenzemissionsfaktor</li>
+      </ul>
+
+      <h2>Rechtliches</h2>
+      <ul>
+        <li><a href="{{ "/impressum.html" | relative_url }}">Impressum</a></li>
+        <li><a href="{{ "/datenschutz.html" | relative_url }}">Datenschutzerklärung</a></li>
+      </ul>
+
+      <p>
+        Zahlen auf dieser Seite basieren teilweise auf Daten von
+        <a href="https://energy-charts.info/" target="_blank" rel="noopener">Energy-Charts</a>
+        (Fraunhofer ISE, CC BY 4.0), von
+        <a href="https://www.smard.de/" target="_blank" rel="noopener">Bundesnetzagentur | SMARD.de</a>
+        (CC BY 4.0) und der
+        <a href="https://transparency.entsoe.eu/" target="_blank" rel="noopener">ENTSO-E Transparency Platform</a>.
+        Seiteninhalt lizenziert unter
+        <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>,
+        Code unter Apache-2.0.
+      </p>
+
+      {% if site.sponsors_url and site.sponsors_url != "" %}
+      <a class="support-btn" href="{{ site.sponsors_url }}" target="_blank" rel="noopener">Projekt unterstützen</a>
+      {% endif %}
+    </div>
+  </footer>
+</body>
+</html>

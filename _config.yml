@@ -1,0 +1,37 @@
+title: Stromfenster
+tagline: "Jetzt einschalten oder besser warten?"
+description: >-
+  Stromfenster ist eine Strom-App, die zeigt, wann in den nächsten 24 Stunden ein guter Zeitpunkt
+  für flexible Stromverbraucher ist – nach CO₂, Börsenpreis und Netzentgelt. Ohne Konto, ohne
+  Gerätesteuerung, ohne Smart Meter.
+lang: de
+
+# Google Play link. While it is empty, the start page shows a "Bald bei Google Play" placeholder and
+# the invitation to the closed test; once it is set, the badge links there and the invitation goes.
+# https://play.google.com/store/apps/details?id=app.stromfenster
+play_url: ""
+
+# Appended to every <title>. The product type goes into the title for findability.
+title_suffix: "Stromfenster – Strom-App"
+
+# The site is served at the root of its own domain (file CNAME). The app links
+# https://stromfenster.app/, /datenschutz.html and /impressum.html directly, so baseurl stays empty
+# and no page gets its own permalink: a page that moves breaks the links in installed apps.
+url: "https://stromfenster.app"
+baseurl: ""
+
+# The layout is self-contained. Without this line the github-pages gem falls back to a default theme
+# and publishes its stylesheet (assets/css/style.css) although no page links it.
+theme: null
+markdown: kramdown
+
+# The footer renders a support button only when this is set (_layouts/default.html).
+sponsors_url: ""
+
+# The site has three pages: Start, Datenschutzerklärung and Impressum (CI checks exactly these).
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - CLAUDE.md
+  - vendor

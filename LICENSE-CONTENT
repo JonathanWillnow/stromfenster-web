@@ -1,0 +1,20 @@
+Stromfenster website content license
+====================================
+
+This repository is dual-licensed, split by what a file *is* rather than where it lives:
+
+- **Code** (Jekyll config, layout, CSS, build tooling) — Apache License 2.0. See `LICENSE`.
+- **Content** (the Markdown pages: index.md, impressum.md, datenschutz.md, and any future page in
+  this repository) — Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+Full CC BY 4.0 legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+
+In short, for the content files: you may share and adapt the material for any purpose, even
+commercially, as long as you give appropriate credit, provide a link to the license, and indicate
+if changes were made.
+
+Note this doesn't relieve anyone (including this project) of the *separate* attribution
+obligations already owed to Energy-Charts (CC BY 4.0, Fraunhofer ISE) and ENTSO-E wherever their
+data is shown — this repo's own CC BY 4.0 license and those upstream obligations are independent
+and both apply.

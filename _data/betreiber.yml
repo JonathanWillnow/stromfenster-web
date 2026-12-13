@@ -1,0 +1,12 @@
+# Operator of the website, the app and the API server. The Impressum and the Datenschutzerklärung
+# both render these fields, so they are entered once, here. Every value ends up on the public site
+# and in this public repo's git history. The address is the c/o address of an Impressum service:
+# never enter a private address here.
+#
+# A value containing "PLATZHALTER" shows the warning banner on the Impressum and fails the CI.
+name: "Jonathan Willnow"
+zusatz: "c/o Impressumservice Dein-Impressum"
+strasse: "Stettiner Str. 41"
+ort: "35410 Hungen"
+land: "Deutschland"
+email: "stromfenster@gmail.com"

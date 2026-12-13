@@ -1,0 +1,12 @@
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Not committed for a GitHub Pages project using the github-pages gem: a pinned lockfile can drift
+# from the versions GitHub's own build infrastructure actually uses and break the build with no
+# local repro.
+Gemfile.lock
+
+.bundle/
+vendor/
