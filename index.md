@@ -3,7 +3,7 @@ layout: default
 title: Stromfenster
 wide: true
 description: >-
-  Stromfenster zeigt, wann in den nächsten 24 Stunden ein guter Zeitpunkt für Waschmaschine,
+  Stromfenster zeigt, wann heute oder morgen ein guter Zeitpunkt für Waschmaschine,
   Geschirrspüler oder E-Auto ist – nach CO₂, Börsenpreis und Netzentgelt.
 ---
 
@@ -11,7 +11,7 @@ description: >-
   <div>
     <p class="chip">Zuerst für Android · iPhone-Version geplant</p>
     <h1>Jetzt einschalten oder besser warten?</h1>
-    <p class="lead">Stromfenster zeigt, wann in den nächsten 24 Stunden ein guter Zeitpunkt für Waschmaschine, Geschirrspüler oder E-Auto ist: nach CO₂, Börsenpreis und Netzentgelt.</p>
+    <p class="lead">Stromfenster zeigt, wann heute oder morgen ein guter Zeitpunkt für Waschmaschine, Geschirrspüler oder E-Auto ist: nach CO₂, Börsenpreis und Netzentgelt.</p>
     <div class="actions">
       {% if site.play_url == "" %}
       <span class="store"><span><small>Bald bei</small> Google Play</span></span>
@@ -28,6 +28,12 @@ description: >-
 </section>
 
 <section>
+  <h2>Warum Stromfenster?</h2>
+  <p>Ziel ist es, Umwelt und Geldbeutel zu schonen und die Netzstabilität zu unterstützen, indem Geräte smarter laufen: dann, wenn viel Strom aus Wind und Sonne da ist.</p>
+  <p>Waschmaschine, Geschirrspüler oder E-Auto verbrauchen viel Strom, können aber oft warten. Das kann CO₂ sparen, mit dynamischem Stromtarif auch Geld.</p>
+</section>
+
+<section>
   <h2>Drei Signale auf einen Blick</h2>
   <div class="cards">
     <div class="card">
@@ -40,7 +46,7 @@ description: >-
     </div>
     <div class="card">
       <h3>Netzentgelt</h3>
-      <p>Niedrig-, Standard- und Hochtarif nach §14a EnWG (Modul 3) für hinterlegte Netzbetreiber oder aus deinen eigenen Angaben. Ohne beides zählen nur CO₂ und Börsenpreis.</p>
+      <p>Deutschland ist zwar eine einzige Strompreiszone, die Netzentgelte legt aber jeder Netzbetreiber selbst fest. Berücksichtigt werden Niedrig-, Standard- und Hochtarif nach §14a EnWG (Modul 3) für hinterlegte Netzbetreiber oder aus deinen eigenen Angaben. Ohne beides zählen nur CO₂ und Börsenpreis.</p>
     </div>
   </div>
 </section>
@@ -52,6 +58,7 @@ description: >-
   <div>
     <h2>Ein Blick auf den Startbildschirm genügt</h2>
     <p>Das Widget zeigt, wie es jetzt aussieht und wann das beste Fenster liegt, ohne dass du die App öffnest. Wenn du magst, erinnert sie dich außerdem abends zu einer Uhrzeit deiner Wahl.</p>
+    <p>Jeder Balken steht für 2 der nächsten 24 Stunden: je niedriger, desto weniger CO₂. Grün heißt guter Moment, orange oder rot lieber warten, ▲ markiert das beste Fenster.</p>
     <p class="example">Beispiel vom 8. Dezember 2026: Für den nächsten Tag von 10 bis 12 Uhr lag die Prognose bei 437 g CO₂ je kWh und 21,8 ct Börsenpreis, für den Moment der Abfrage bei 474 g und 31,9 ct.</p>
   </div>
 </section>
