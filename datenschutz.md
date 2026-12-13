@@ -238,11 +238,11 @@ nur der Betreiber; die Anmeldung per SSH ist nur mit kryptografischem Schlüssel
 |---|---|---|
 | Einstellungen der App | Ihr Gerät | bis Sie den App-Speicher leeren oder die App deinstallieren |
 | Server-Protokolle (gekürzte IP-Adresse) | Hetzner, Nürnberg | 14 Tage, technisch bedingt höchstens 15 |
-| Zählung zum Schutz vor Überlastung | Arbeitsspeicher des Servers | etwa zwei Minuten nach dem letzten Abruf |
-| Eigenes Netzentgelt (ohne IP-Adresse) | Arbeitsspeicher des Servers | spätestens bis zum nächsten Neustart des Dienstes |
+| Zählung zum Schutz vor Überlastung | Arbeits&shy;speicher des Servers | etwa zwei Minuten nach dem letzten Abruf |
+| Eigenes Netzentgelt (ohne IP-Adresse) | Arbeits&shy;speicher des Servers | spätestens bis zum nächsten Neustart des Dienstes |
 | Prognose-Protokoll (ohne IP-Adresse und Kennung) | Supabase, EU | ohne Frist; Sicherungskopie 14 Tage |
 | E-Mails | Postfach bei Google | bis Ihr Anliegen erledigt ist |
-| Briefe | Impressumservice, danach bei uns | bei uns bis Ihr Anliegen erledigt ist |
+| Briefe | Impressum&shy;service, danach bei uns | bei uns bis Ihr Anliegen erledigt ist |
 | Aufrufe dieser Website | GitHub | nach Angaben von GitHub, ohne genannte Frist |
 
 ## 9. Ihre Rechte
