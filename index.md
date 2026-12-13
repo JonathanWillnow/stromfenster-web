@@ -29,8 +29,8 @@ description: >-
 
 <section>
   <h2>Warum Stromfenster?</h2>
-  <p>Ziel ist es, Umwelt und Geldbeutel zu schonen und die Netzstabilität zu unterstützen: Große Verbraucher laufen dann, wenn viel Strom aus Wind und Sonne da ist.</p>
-  <p>Waschmaschine, Geschirrspüler oder E-Auto brauchen viel Strom, müssen aber selten sofort laufen. Zur richtigen Zeit gestartet, verursachen sie weniger CO₂ und kosten mit dynamischem Stromtarif oft weniger.</p>
+  <p>Ziel ist es, Umwelt und Geldbeutel zu schonen und die Netzstabilität zu unterstützen, indem Geräte smarter laufen: dann, wenn viel Strom aus Wind und Sonne da ist.</p>
+  <p>Waschmaschine, Geschirrspüler oder E-Auto verbrauchen viel Strom, können aber oft warten. Das kann CO₂ sparen, mit dynamischem Stromtarif auch Geld.</p>
 </section>
 
 <section>
