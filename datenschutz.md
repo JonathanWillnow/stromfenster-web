@@ -27,7 +27,7 @@ Diese Datenschutzerklärung gilt für
 - Stromfenster braucht kein Konto und keine Registrierung.
 - Die App enthält keine Analyse-, Tracking-, Werbe- oder Absturzberichts-Dienste.
 - Ihre Einstellungen werden nur auf Ihrem Gerät gespeichert. Für jeden Abruf schickt die App einige
-  davon mit (CO₂-Signal, Netzbetreiber-Region oder eigenes Netzentgelt).
+  davon mit (Netzbetreiber-Region oder eigenes Netzentgelt).
 - Der Server erhält bei jedem Abruf Ihre IP-Adresse, wie jeder Server im Internet. Er kürzt sie,
   bevor er etwas protokolliert, und löscht die Protokolle nach 14 Tagen, technisch bedingt
   spätestens nach 15.
@@ -51,7 +51,7 @@ E-Mail: <a href="mailto:{{ b.email }}">{{ b.email }}</a> – auch für alle Frag
 
 Die App speichert nur auf Ihrem Gerät:
 
-- Ihre Einstellungen: das gewählte CO₂-Signal, die Netzbetreiber-Region, die Erinnerung (an oder
+- Ihre Einstellungen: die Netzbetreiber-Region, die Erinnerung (an oder
   aus, Uhrzeit), die ausgewählten Geräte und deren Verbrauchswerte, ob Sie einen dynamischen
   Stromtarif haben, eigene Netzentgelte samt der Namen, die Sie ihnen geben, und welcher
   Tageshinweis zuletzt angezeigt wurde;
@@ -84,7 +84,7 @@ fortsetzen, den Ruhezustand kurz verhindern und einen Vordergrunddienst ausführ
 Die App verbindet sich nur mit `api.stromfenster.app`, verschlüsselt per HTTPS. Sie ruft dort ab:
 
 - die Liste der hinterlegten Netzbetreiber, ohne dabei Angaben von Ihnen zu senden;
-- die Empfehlung. Dafür sendet sie das gewählte CO₂-Signal, den Vorhersagezeitraum und die Länge
+- die Empfehlung. Dafür sendet sie den Vorhersagezeitraum und die Länge
   des Zeitfensters, außerdem entweder die gewählte Netzbetreiber-Region oder Ihr eigenes
   Netzentgelt (Zeitfenster, Tarifstufen und Nettopreise, nicht den Namen, den Sie ihm gegeben haben).
 

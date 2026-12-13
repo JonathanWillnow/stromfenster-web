@@ -38,7 +38,7 @@ description: >-
   <div class="cards">
     <div class="card">
       <h3>CO₂</h3>
-      <p>Wie viel CO₂ beim Strom anfällt. Du wählst, ob der Durchschnitt des Strommix oder der Grenzemissionsfaktor das Ranking bestimmt.</p>
+      <p>Wie viel CO₂ beim Strom anfällt. Bewertet wird nach dem Durchschnitt des Strommix; den Grenzwert zeigt die App als Schätzung daneben.</p>
     </div>
     <div class="card">
       <h3>Börsenpreis</h3>
