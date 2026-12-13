@@ -3,7 +3,7 @@ layout: default
 title: Stromfenster
 wide: true
 description: >-
-  Stromfenster zeigt, wann in den nächsten 24 Stunden ein guter Zeitpunkt für Waschmaschine,
+  Stromfenster zeigt, wann heute oder morgen ein guter Zeitpunkt für Waschmaschine,
   Geschirrspüler oder E-Auto ist – nach CO₂, Börsenpreis und Netzentgelt.
 ---
 
@@ -11,7 +11,7 @@ description: >-
   <div>
     <p class="chip">Zuerst für Android · iPhone-Version geplant</p>
     <h1>Jetzt einschalten oder besser warten?</h1>
-    <p class="lead">Stromfenster zeigt, wann in den nächsten 24 Stunden ein guter Zeitpunkt für Waschmaschine, Geschirrspüler oder E-Auto ist: nach CO₂, Börsenpreis und Netzentgelt.</p>
+    <p class="lead">Stromfenster zeigt, wann heute oder morgen ein guter Zeitpunkt für Waschmaschine, Geschirrspüler oder E-Auto ist: nach CO₂, Börsenpreis und Netzentgelt.</p>
     <div class="actions">
       {% if site.play_url == "" %}
       <span class="store"><span><small>Bald bei</small> Google Play</span></span>

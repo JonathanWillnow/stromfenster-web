@@ -2,7 +2,7 @@
 
 ## What this repo is
 
-The public website for **Stromfenster**, an app that says when in the next 24 hours it is best to run
+The public website for **Stromfenster**, an app that says when today or tomorrow it is best to run
 flexible household loads, ranked by CO₂ intensity, §14a grid-fee tier and day-ahead price. It is built
 for Android first and an iPhone version is planned: don't describe the product as an "Android app".
 
