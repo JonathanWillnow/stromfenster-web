@@ -38,7 +38,7 @@ description: >-
   <div class="cards">
     <div class="card">
       <h3>CO₂</h3>
-      <p>Wie viel CO₂ beim Strom anfällt. Bewertet wird nach dem Durchschnitt des Strommix; den Grenzwert zeigt die App als Schätzung daneben.</p>
+      <p>Wie viel CO₂ beim Strom anfällt. Bewertet wird nach dem Durchschnitt des Strommix; den Grenzwert zeigt die App als Schätzung daneben. Der Grenzwert schätzt, welche Kraftwerke bei zusätzlichem Verbrauch um diese Uhrzeit typischerweise einspringen und wie viel CO₂ dabei anfällt.</p>
     </div>
     <div class="card">
       <h3>Börsenpreis</h3>
