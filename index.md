@@ -14,12 +14,15 @@ description: >-
     <p class="lead">Stromfenster zeigt, wann heute oder morgen ein guter Zeitpunkt für Waschmaschine, Geschirrspüler oder E-Auto ist: nach CO₂, Börsenpreis und Netzentgelt.</p>
     <div class="actions">
       {% if site.play_url == "" %}
-      <span class="store"><span><small>Bald bei</small> Google Play</span></span>
+      <a class="store" href="{{ site.tester_group_url }}"><span><small>Bald bei</small> Google Play</span></a>
       <a class="button" href="#test">Vorab testen</a>
       {% else %}
       <a class="store" href="{{ site.play_url }}"><span><small>Jetzt bei</small> Google Play</span></a>
       {% endif %}
     </div>
+    {% if site.play_url == "" %}
+    <p class="facts">Zum Testen tritt der Google-Gruppe „stromfenster-tester“ bei (Klick auf „Bald bei Google Play“). Zu Testbeginn folgt dort ein Link zur App, über den du selbst beitreten kannst.</p>
+    {% endif %}
     <p class="facts">Kein Konto · Keine Werbung · Kein Tracking</p>
   </div>
   <figure class="phone">

@@ -11,6 +11,9 @@ lang: de
 # https://play.google.com/store/apps/details?id=app.stromfenster
 play_url: ""
 
+# Closed-test Google Group, linked from the "Bald bei Google Play" badge while play_url is empty.
+tester_group_url: "https://groups.google.com/g/stromfenster-tester"
+
 # Appended to every <title>. The product type goes into the title for findability.
 title_suffix: "Stromfenster – Strom-App"
 
