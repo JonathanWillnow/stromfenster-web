@@ -23,6 +23,14 @@ jobs:
           ruby-version: "3.3"
           bundler-cache: true
 
+      # The demo page's rating logic, against a real /ranking answer (test/).
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Test the demo's rating logic
+        run: node --test
+
       - name: Build site
         run: bundle exec jekyll build --strict_front_matter
 
@@ -41,17 +49,17 @@ jobs:
             echo "::error::a rendered page still links below /stromfenster-web"; exit 1
           fi
 
-      # Look at what was rendered, not at the Markdown it came from. Exactly the three
+      # Look at what was rendered, not at the Markdown it came from. Exactly the four
       # published pages (a page published by mistake fails here), and on each of them
       # the navigation, and in its footer the attribution of Energy-Charts, SMARD (the price data)
       # and ENTSO-E.
       - name: Check rendered pages, navigation and attribution
         run: |
           pages=$(find _site -name '*.html' | sort)
-          expected=$'_site/datenschutz.html\n_site/impressum.html\n_site/index.html'
-          [ "$pages" = "$expected" ] || { echo "::error::built pages differ from the three published ones: $(echo $pages)"; exit 1; }
+          expected=$'_site/datenschutz.html\n_site/demo.html\n_site/impressum.html\n_site/index.html'
+          [ "$pages" = "$expected" ] || { echo "::error::built pages differ from the four published ones: $(echo $pages)"; exit 1; }
           for f in $pages; do
-            for needle in '>Start<' '>Datenschutz<' '>Impressum<'; do
+            for needle in '>Start<' '>Demo<' '>Datenschutz<' '>Impressum<'; do
               grep -q -- "$needle" "$f" || { echo "::error file=$f::missing in the rendered page: $needle"; exit 1; }
             done
             # The attribution must be in the rendered footer itself, not just

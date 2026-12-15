@@ -4,7 +4,7 @@ title: Datenschutzerklärung
 description: >-
   Datenschutzerklärung für die App Stromfenster, ihren Server api.stromfenster.app und die
   Website stromfenster.app.
-stand: "13. Dezember 2026"
+stand: "15. Dezember 2026"
 ---
 
 {% comment %} Facts checked against the code, last on 7.12.2026. Statements about providers are taken
@@ -195,9 +195,16 @@ EU-Kommission. Einzelheiten:
 Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO: unser berechtigtes Interesse an einer sicheren und
 funktionsfähigen Website.
 
-Die Website setzt keine Cookies, nutzt keine Analyse- oder Tracking-Werkzeuge und lädt keine Inhalte
-von anderen Servern, also keine externen Schriften, Skripte oder Bilder. Es gibt kein
-Kontaktformular.
+Die Website setzt keine Cookies, nutzt keine Analyse- oder Tracking-Werkzeuge und lädt keine
+externen Schriften, Skripte oder Bilder. Es gibt kein Kontaktformular.
+
+**Live-Demo:** Beim Öffnen der Seite „Demo“ ruft Ihr Browser die aktuellen Prognosewerte direkt von
+unserem Server api.stromfenster.app ab. Keine andere Seite lädt etwas von diesem Server. Der Server
+erhält dabei wie bei jedem Abruf Ihre IP-Adresse und behandelt sie, wie in Abschnitt 3 beschrieben
+(gekürzt protokolliert, Löschung nach 14 Tagen). Es geht eine feste Anfrage ohne Netzbetreiber hin;
+was Sie am Regler einstellen, bleibt in Ihrem Browser. Die Demo setzt keine Cookies und speichert
+nichts in Ihrem Browser. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO: unser berechtigtes
+Interesse, die von Ihnen angeforderte Vorschau auszuliefern.
 
 Die Website verlinkt auf externe Quellen (Energy-Charts, SMARD, ENTSO-E, Umweltbundesamt,
 Electricity Maps). Für deren Seiten gelten deren eigene Datenschutzbestimmungen.
@@ -237,7 +244,7 @@ nur der Betreiber; die Anmeldung per SSH ist nur mit kryptografischem Schlüssel
 | Daten | Ort | Speicherdauer |
 |---|---|---|
 | Einstellungen der App | Ihr Gerät | bis Sie den App-Speicher leeren oder die App deinstallieren |
-| Server-Protokolle (gekürzte IP-Adresse) | Hetzner, Nürnberg | 14 Tage, technisch bedingt höchstens 15 |
+| Server-Protokolle (gekürzte IP-Adresse), auch bei der Live-Demo | Hetzner, Nürnberg | 14 Tage, technisch bedingt höchstens 15 |
 | Zählung zum Schutz vor Überlastung | Arbeits&shy;speicher des Servers | etwa zwei Minuten nach dem letzten Abruf |
 | Eigenes Netzentgelt (ohne IP-Adresse) | Arbeits&shy;speicher des Servers | spätestens bis zum nächsten Neustart des Dienstes |
 | Prognose-Protokoll (ohne IP-Adresse und Kennung) | Supabase, EU | ohne Frist; Sicherungskopie 14 Tage |
