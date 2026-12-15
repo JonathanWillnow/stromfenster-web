@@ -46,7 +46,7 @@ description: >-
     </div>
     <div class="card">
       <h3>Börsenpreis</h3>
-      <p>Der Day-Ahead-Preis zeigt, wann Strom an der Börse günstig ist. Er ist nicht dein Strompreis.</p>
+      <p>Strom ist an der Börse nicht jede Stunde gleich teuer, und die Preise für morgen stehen schon am Vortag fest. Mit dynamischem Tarif zeigt dir Stromfenster die günstigen Stunden.</p>
     </div>
     <div class="card">
       <h3>Netzentgelt</h3>
