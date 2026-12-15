@@ -34,6 +34,7 @@ description: >-
   <h2>Warum Stromfenster?</h2>
   <p>Ziel ist es, Umwelt und Geldbeutel zu schonen und die Netzstabilität zu unterstützen, indem Geräte smarter laufen: dann, wenn viel Strom aus Wind und Sonne da ist.</p>
   <p>Waschmaschine, Geschirrspüler oder E-Auto verbrauchen viel Strom, können aber oft warten. Das kann CO₂ sparen, mit dynamischem Stromtarif auch Geld.</p>
+  <p><a href="{{ "/demo.html" | relative_url }}">Probier es selbst aus: das Widget live im Browser</a></p>
 </section>
 
 <section>
@@ -62,6 +63,7 @@ description: >-
     <h2>Ein Blick auf den Startbildschirm genügt</h2>
     <p>Das Widget zeigt, wie es jetzt aussieht und wann das beste Fenster liegt, ohne dass du die App öffnest. Wenn du magst, erinnert sie dich außerdem abends zu einer Uhrzeit deiner Wahl.</p>
     <p>Jeder Balken steht für 2 der nächsten 24 Stunden: je niedriger, desto weniger CO₂. Grün heißt guter Moment, orange oder rot lieber warten, ▲ markiert das beste Fenster.</p>
+    <p><a href="{{ "/demo.html" | relative_url }}">Probier es selbst aus: das Widget live im Browser</a></p>
     <p class="example">Beispiel vom 8. Dezember 2026: Für den nächsten Tag von 10 bis 12 Uhr lag die Prognose bei 437 g CO₂ je kWh und 21,8 ct Börsenpreis, für den Moment der Abfrage bei 474 g und 31,9 ct.</p>
   </div>
 </section>

@@ -10,6 +10,11 @@
   <meta property="og:description" content="{{ page.description | default: site.description | strip_html | strip_newlines }}">
   <meta property="og:image" content="{{ site.url }}/assets/preview.png">
   <link rel="icon" type="image/svg+xml" href="{{ "/assets/logo.svg" | relative_url }}">
+  {% if page.demo %}
+  <!-- Only this page may reach the API, and only from its own script. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src {{ site.api_url }}; base-uri 'none'; form-action 'none'">
+  <link rel="stylesheet" href="{{ "/assets/demo.css" | relative_url }}">
+  {% endif %}
   <style>
     /* Figtree and the colours are the app's. The font is served from this site, never from a CDN. */
     @font-face {
@@ -171,6 +176,7 @@
       <a class="site-title" href="{{ "/" | relative_url }}"><img src="{{ "/assets/logo.svg" | relative_url }}" width="26" height="26" alt="">{{ site.title }}</a>
       <nav class="site-nav">
         <a href="{{ "/" | relative_url }}">Start</a>
+        <a href="{{ "/demo.html" | relative_url }}">Demo</a>
         <a href="{{ "/datenschutz.html" | relative_url }}">Datenschutz</a>
         <a href="{{ "/impressum.html" | relative_url }}">Impressum</a>
       </nav>

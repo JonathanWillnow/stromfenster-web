@@ -1,0 +1,61 @@
+/* The live demo (/demo.html). The widget keeps the Android widget's own light colours in both colour
+   schemes, like the real one; everything around it follows the site. */
+.demo-intro { max-width: 38rem; }
+.demo { max-width: 34rem; margin: 2rem auto; }
+.demo-start img { display: block; width: 100%; height: auto; border-radius: 1.75rem; }
+.demo-start p { color: var(--muted); font-size: 0.95rem; }
+.demo-start button, .demo-retry {
+  font: inherit; font-weight: 700; cursor: pointer; border: 0; border-radius: 0.8rem;
+  min-height: 3.25rem; padding: 0.5rem 1.4rem; background: var(--accent); color: var(--on-accent);
+}
+.demo-start button { margin-top: 0.75rem; }
+.demo-status { min-height: 1.5rem; margin: 0.75rem 0 0; color: var(--muted); font-size: 0.95rem; }
+.demo-status.error { color: var(--fg); font-weight: 700; }
+
+.widget {
+  background: #fff6e4; color: #14231a; border-radius: 1.75rem; padding: 1rem 1.1rem 0.9rem;
+}
+.widget-headline { margin: 0; font-size: 1.05rem; font-weight: 800; line-height: 1.3; }
+.widget-best { margin: 0; font-size: 0.85rem; color: #4f5b53; min-height: 1.3em; }
+.widget-bars { display: flex; align-items: flex-end; height: 4.5rem; margin-top: 0.4rem; }
+.widget-bars > div { flex: 1; padding: 0 1px; display: flex; align-items: flex-end; }
+.widget-bars i { display: block; width: 100%; border-radius: 3px; }
+.widget-marks { display: flex; height: 0.8rem; font-size: 0.6rem; line-height: 0.8rem; text-align: center; }
+.widget-marks span { flex: 1; }
+.widget-ticks { display: flex; justify-content: space-between; font-size: 0.7rem; color: #4f5b53; }
+.widget-foot { margin: 0.35rem 0 0; font-size: 0.8rem; color: #4f5b53; }
+
+.slider { margin-top: 1.25rem; padding: 0 0.4rem; }
+.slider-head { display: flex; justify-content: space-between; gap: 0.75rem; font-weight: 800; font-size: 0.95rem; }
+.slider-head output { font-weight: 700; color: var(--accent); }
+/* Like the app's slider: a neutral track with one dot per step, nothing fills up from the left. */
+.slider-track { position: relative; }
+.slider-dots {
+  position: absolute; left: 0.7rem; right: 0.7rem; top: 50%; display: flex; justify-content: space-between;
+  align-items: center; transform: translateY(-50%); pointer-events: none;
+}
+.slider-dots::before {
+  content: ""; position: absolute; left: -0.7rem; right: -0.7rem; top: 50%; height: 4px; margin-top: -2px;
+  border-radius: 2px; background: var(--border);
+}
+.slider-dots i { position: relative; width: 6px; height: 6px; border-radius: 50%; background: var(--muted); }
+.slider-dots i:nth-child(3) { width: 10px; height: 10px; }
+.slider input {
+  position: relative; display: block; width: 100%; min-height: 3rem; margin: 0; background: transparent;
+  -webkit-appearance: none; appearance: none; cursor: pointer;
+}
+.slider input::-webkit-slider-runnable-track { background: transparent; height: 3rem; }
+.slider input::-moz-range-track { background: transparent; }
+.slider input::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 1.4rem; height: 1.4rem; margin-top: 0.8rem; border-radius: 50%;
+  background: var(--fg); border: 0;
+}
+.slider input::-moz-range-thumb { width: 1.4rem; height: 1.4rem; border-radius: 50%; background: var(--fg); border: 0; }
+.slider input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 0.5rem; }
+.slider-ends { display: flex; justify-content: space-between; color: var(--muted); font-size: 0.85rem; }
+.demo-legend { max-width: 38rem; }
+.demo-legend li { margin: 0.35rem 0; }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden;
+  clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
