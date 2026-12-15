@@ -11,6 +11,10 @@ lang: de
 # https://play.google.com/store/apps/details?id=app.stromfenster
 play_url: ""
 
+# The API the demo page (/demo.html) reads when it opens. Also the only host its content security policy
+# allows. Never anything but our own server.
+api_url: "https://api.stromfenster.app"
+
 # Closed-test Google Group, linked from the "Bald bei Google Play" badge while play_url is empty.
 tester_group_url: "https://groups.google.com/g/stromfenster-tester"
 
@@ -31,10 +35,12 @@ markdown: kramdown
 # The footer renders a support button only when this is set (_layouts/default.html).
 sponsors_url: ""
 
-# The site has three pages: Start, Datenschutzerklärung and Impressum (CI checks exactly these).
+# The site has four pages: Start, Demo, Datenschutzerklärung and Impressum (CI checks exactly these).
 exclude:
   - Gemfile
   - Gemfile.lock
   - README.md
   - CLAUDE.md
+  - package.json
+  - test
   - vendor
