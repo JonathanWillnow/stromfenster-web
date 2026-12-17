@@ -21,7 +21,7 @@ description: >-
       {% endif %}
     </div>
     {% if site.play_url == "" %}
-    <p class="facts">Zum Testen tritt der Google-Gruppe „stromfenster-tester“ bei (Klick auf „Bald bei Google Play“). Zu Testbeginn folgt dort ein Link zur App, über den du selbst beitreten kannst.</p>
+    <p class="facts">Der Test läuft: <a href="#test">In drei Schritten bist du dabei.</a></p>
     {% endif %}
     <p class="facts">Kein Konto · Keine Werbung · Kein Tracking</p>
   </div>
@@ -89,11 +89,15 @@ description: >-
 {% if site.play_url == "" %}
 <section class="panel" id="test">
   <h2>Beim Test dabei sein</h2>
-  <p>Die App ist noch nicht öffentlich verfügbar. Wir bereiten einen geschlossenen Test unter Android vor, den Google vor der Veröffentlichung verlangt: mindestens 12 Personen, 14 Tage am Stück.</p>
-  <p>So machst du mit: Tritt der Google-Gruppe „stromfenster-tester“ bei. Zu Testbeginn folgt dort ein Link zur App, über den du selbst beitreten kannst. Du brauchst ein Android-Handy ab Android 8.0 und das Google-Konto, mit dem es im Play Store angemeldet ist.</p>
-  <p><a class="button" href="{{ site.tester_group_url }}">Zur Google-Gruppe</a></p>
-  <p>Wichtig ist, dass du bis zum Ende des Tests eingetragen bleibst und die App nicht deinstallierst. Der Test endet, wenn Google die App zur Veröffentlichung freigibt, voraussichtlich in der ersten Januarhälfte; wir sagen Bescheid. Wir nutzen deine Adresse nur dafür und löschen sie spätestens einen Monat nach dem Ende des Tests aus Gruppe und Liste, mehr dazu in der <a href="{{ "/datenschutz.html" | relative_url }}">Datenschutzerklärung</a>.</p>
-  <p>Klappt der Beitritt nicht? Dann schreib uns die E-Mail-Adresse des Google-Kontos, mit dem dein Handy im Play Store angemeldet ist, wir tragen dich ein.</p>
+  <p>Die App ist noch nicht öffentlich verfügbar. Jetzt läuft der geschlossene Test unter Android, den Google vor der Veröffentlichung verlangt: mindestens 12 Personen, 14 Tage am Stück. Du brauchst ein Android-Handy ab Android 8.0. Nimm bei allen drei Schritten das Google-Konto, mit dem es im Play Store angemeldet ist.</p>
+  <ol>
+    <li><a href="{{ site.tester_group_url }}">Der Google-Gruppe „stromfenster-tester“ beitreten</a></li>
+    <li><a href="https://play.google.com/apps/testing/app.stromfenster">Zum Test anmelden</a></li>
+    <li><a href="https://play.google.com/store/apps/details?id=app.stromfenster">App bei Google Play herunterladen</a></li>
+  </ol>
+  <p>Zeigt ein Link noch nichts an, probier es etwas später noch einmal.</p>
+  <p>Wichtig ist, dass du bis zum Ende des Tests eingetragen bleibst und die App nicht deinstallierst. Der Test läuft voraussichtlich bis Mitte Januar; wir sagen Bescheid. Wir nutzen deine Adresse nur dafür und löschen sie spätestens einen Monat nach dem Ende des Tests aus Gruppe und Liste, mehr dazu in der <a href="{{ "/datenschutz.html" | relative_url }}">Datenschutzerklärung</a>.</p>
+  <p>Spar nicht mit Rückmeldungen, und leite die Seite gern an weitere Tester weiter. Klappt der Beitritt nicht? Dann schreib uns die E-Mail-Adresse des Google-Kontos, mit dem dein Handy im Play Store angemeldet ist, wir tragen dich ein.</p>
   <p><a class="button" href="mailto:{{ site.data.betreiber.email }}?subject=Stromfenster-Test">{{ site.data.betreiber.email }}</a></p>
 </section>
 {% endif %}
