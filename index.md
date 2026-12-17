@@ -14,7 +14,7 @@ description: >-
     <p class="lead">Stromfenster zeigt, wann heute oder morgen ein guter Zeitpunkt für Waschmaschine, Geschirrspüler oder E-Auto ist: nach CO₂, Börsenpreis und Netzentgelt.</p>
     <div class="actions">
       {% if site.play_url == "" %}
-      <a class="store" href="{{ site.tester_group_url }}"><span><small>Bald bei</small> Google Play</span></a>
+      <a class="store" href="#test"><span><small>Bald bei</small> Google Play</span></a>
       <a class="button" href="#test">Vorab testen</a>
       {% else %}
       <a class="store" href="{{ site.play_url }}"><span><small>Jetzt bei</small> Google Play</span></a>

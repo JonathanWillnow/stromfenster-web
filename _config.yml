@@ -15,7 +15,7 @@ play_url: ""
 # allows. Never anything but our own server.
 api_url: "https://api.stromfenster.app"
 
-# Closed-test Google Group, linked from the "Bald bei Google Play" badge while play_url is empty.
+# Closed-test Google Group, step 1 in the start page's test section while play_url is empty.
 tester_group_url: "https://groups.google.com/g/stromfenster-tester"
 
 # Appended to every <title>. The product type goes into the title for findability.
