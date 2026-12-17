@@ -4,7 +4,7 @@ title: Datenschutzerklärung
 description: >-
   Datenschutzerklärung für die App Stromfenster, ihren Server api.stromfenster.app und die
   Website stromfenster.app.
-stand: "15. Dezember 2026"
+stand: "17. Dezember 2026"
 ---
 
 {% comment %} Facts checked against the code, last on 7.12.2026. Statements about providers are taken
@@ -178,9 +178,9 @@ selbst bewahren wir ohne Frist auf, weil sie die Grundlage der Genauigkeitsmessu
 ### Datenquellen
 
 Der Server bezieht Daten zum Strommix und zu Börsenpreisen von
-[Energy-Charts](https://energy-charts.info/) (Fraunhofer ISE) und der
-[ENTSO-E Transparency Platform](https://transparency.entsoe.eu/). Dabei übermittelt er keine Daten
-über Sie.
+[Energy-Charts](https://energy-charts.info/) (Fraunhofer ISE), von [SMARD.de](https://www.smard.de/)
+(Bundesnetzagentur) und der [ENTSO-E Transparency Platform](https://transparency.entsoe.eu/). Dabei
+übermittelt er keine Daten über Sie.
 
 ## 4. Diese Website
 

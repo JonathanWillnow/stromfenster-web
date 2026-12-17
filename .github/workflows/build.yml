@@ -51,7 +51,7 @@ jobs:
 
       # Look at what was rendered, not at the Markdown it came from. Exactly the four
       # published pages (a page published by mistake fails here), and on each of them
-      # the navigation, and in its footer the attribution of Energy-Charts, SMARD (the price data)
+      # the navigation, and in its footer the attribution of Energy-Charts, SMARD (price data and fallback mix)
       # and ENTSO-E.
       - name: Check rendered pages, navigation and attribution
         run: |

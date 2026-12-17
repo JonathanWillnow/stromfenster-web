@@ -28,7 +28,7 @@ paths must never move.
 - Operator details live once, in `_data/betreiber.yml`.
 - For truncated IP addresses say "gekürzt", never "anonymisiert", and never claim that nothing personal
   is stored server-side.
-- Data from Energy-Charts (CC BY 4.0), the Bundesnetzagentur's SMARD (the price data, CC BY 4.0) and
+- Data from Energy-Charts (CC BY 4.0), the Bundesnetzagentur's SMARD (the price data and the fallback mix, CC BY 4.0) and
   ENTSO-E carries its attribution wherever it is shown.
 
 ## The demo page
