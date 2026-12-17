@@ -26,7 +26,7 @@ description: >-
 <ul class="demo-legend">
   <li>Jeder Balken ist ein Zeitfenster von zwei Stunden, der erste ist das laufende. Die Höhe zeigt den CO₂-Ausstoß des Stroms, die Farbe die Bewertung nach deiner Einstellung, von grün (gut) bis rot.</li>
   <li>Das ▲ markiert das beste Fenster. Graue Stummel sind Zeiten, für die noch keine Daten vorliegen. Die Börsenpreise für morgen erscheinen am Vortag gegen 13 Uhr.</li>
-  <li>Alle Werte sind Prognosen auf Basis von Energy-Charts (Fraunhofer ISE, CC BY 4.0) und Börsenpreisen von Bundesnetzagentur | SMARD.de, keine Messungen.</li>
+  <li>Alle Werte sind Prognosen auf Basis von Energy-Charts (Fraunhofer ISE, CC BY 4.0) und Bundesnetzagentur | SMARD.de (Börsenpreise und, wenn Energy-Charts ausfällt, Erzeugungsmix; CC BY 4.0), keine Messungen.</li>
 </ul>
 
 <script type="module" src="{{ "/assets/demo.js" | relative_url }}"></script>

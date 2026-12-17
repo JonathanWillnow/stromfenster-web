@@ -100,5 +100,5 @@ description: >-
 
 <section>
   <h2>Datenquellen</h2>
-  <p>Die Zahlen basieren auf Daten von <a href="https://energy-charts.info/">Energy-Charts</a> (Fraunhofer ISE, CC BY 4.0), von <a href="https://www.smard.de/">Bundesnetzagentur | SMARD.de</a> (Börsenpreise, CC BY 4.0) und der <a href="https://transparency.entsoe.eu/">ENTSO-E Transparency Platform</a>. Prognosen sind keine Messungen.</p>
+  <p>Die Zahlen basieren auf Daten von <a href="https://energy-charts.info/">Energy-Charts</a> (Fraunhofer ISE, CC BY 4.0), von <a href="https://www.smard.de/">Bundesnetzagentur | SMARD.de</a> (Börsenpreise und, wenn Energy-Charts ausfällt, Erzeugungsmix; CC BY 4.0) und der <a href="https://transparency.entsoe.eu/">ENTSO-E Transparency Platform</a>. Prognosen sind keine Messungen.</p>
 </section>
